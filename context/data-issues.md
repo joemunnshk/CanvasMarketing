@@ -25,6 +25,9 @@ Neither season contains promo cards. Each has 41 base cards.
 - **Men in Gold** has a second subject, Will Richard. The data model needs to allow more than one subject.
 
 ## Pictures
+- **Season 1 (all 41 cards) and Super Steph link to Photoshop print files (.psd), not pictures.** Drive's preview of
+  them shows print layers (silhouettes and the card back), not the art, so these cards show "Picture coming soon". To fix:
+  link a PNG or JPG for each in the sheet and in `data/raw/image-links.tsv`, or upload one in the admin app.
 - Four pairs of cards link to the same Drive file, so one card in each pair probably has the wrong picture:
   One-Handed Magic and Better Fundamentals (S2); Turnaround Half-Court Shot and 25000; First Man on the 4000 Land and Yes
   Blood, Still No Foul; Ain't No Way and Natural Born Killers (all S1).

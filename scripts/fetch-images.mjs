@@ -26,15 +26,9 @@ const failed = []
 for (const { file, url } of list) {
   if (existsSync(`${DIR}/${file}`)) { skipped++; continue }
   try {
-    let out
-    try {
-      out = await toWebp(url)
-    } catch (err) {
-      // Some checklist pictures are Photoshop files, which sharp can't read. Drive renders a preview of those.
-      const driveId = /drive\.google\.com\/.*[?&]id=([\w-]+)/.exec(url)?.[1]
-      if (!driveId) throw err
-      out = await toWebp(`https://drive.google.com/thumbnail?id=${driveId}&sz=w1000`)
-    }
+    // Season 1 and Super Steph link to Photoshop print files. They fail here on purpose: Drive's preview of them
+    // shows print layers, not the card art, so those cards say "Picture coming soon" until a real picture is linked.
+    const out = await toWebp(url)
     writeFileSync(`${DIR}/${file}`, out)
     got++
     console.log(`saved ${file} (${Math.round(out.length / 1024)} KB)`)
