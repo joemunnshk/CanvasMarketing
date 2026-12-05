@@ -11,6 +11,7 @@ on:
       - data/raw/**
       - data/corrections.json
       - apps/web/src/data/cards.json
+      - scripts/fetch-images.mjs
 
 permissions:
   contents: write
