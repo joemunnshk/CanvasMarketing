@@ -12,6 +12,7 @@ on:
       - data/corrections.json
       - apps/web/src/data/cards.json
       - scripts/fetch-images.mjs
+      - .github/workflows/fetch-images.yml
 
 permissions:
   contents: write
