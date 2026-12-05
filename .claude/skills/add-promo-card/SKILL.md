@@ -9,7 +9,7 @@ description: Use when Joe gives a Steph Curry TBC promo, chase or other card tha
    distributed (case hit, event, giveaway), and image. Leave anything not stated blank. Never guess.
 2. Look for an existing manual grouping in `sets.manual.json` (for example "GOAT Chase"). If none fits, propose one, with
    a `note` saying it is not an official product code.
-3. Add the card to `cards.json` with `source: "manual"`, a generated ID in the project's format, `notes` and at least one
+3. Add the card in the admin app (`npm run dev:admin`) or directly in `cards.json`, with `source: "manual"`, a generated ID in the project's format, `notes` and at least one
    entry in `sources[]` (label plus URL). If the image comes from a seller's listing, say so in `notes`.
 4. Run `node scripts/validate-data.mjs`.
 5. Reply with the card as entered, what was left blank and why, and the link to check.

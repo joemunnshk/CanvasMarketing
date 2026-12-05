@@ -1,0 +1,40 @@
+# Downloads any card pictures the site doesn't have yet (from the checklist's Google Drive links and each hand-entered
+# card's imageUrl), converts them to .webp and commits them. Run it from the Actions tab after adding cards. The commit
+# then triggers the Pages deploy.
+name: Fetch card pictures
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - data/raw/**
+      - data/corrections.json
+      - apps/web/src/data/cards.json
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-images
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run images
+      - run: npm run validate
+      - name: Commit new pictures
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add apps/web/public/cards apps/web/src/data/cards.json data/images.json
+          if git diff --cached --quiet; then echo "Nothing new."; exit 0; fi
+          git commit -m "Add card pictures"
+          git push

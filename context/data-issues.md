@@ -23,3 +23,10 @@ Neither season contains promo cards. Each has 41 base cards.
 - **Super Steph** is dated 10/24/2026. It's probably 10/24/2025.
 - **From the Booth** (2/15/2026) comes after 10 Years Ago (2/27/2026). The order or the date is wrong.
 - **Men in Gold** has a second subject, Will Richard. The data model needs to allow more than one subject.
+
+## Pictures
+- Four pairs of cards link to the same Drive file, so one card in each pair probably has the wrong picture:
+  One-Handed Magic and Better Fundamentals (S2); Turnaround Half-Court Shot and 25000; First Man on the 4000 Land and Yes
+  Blood, Still No Foul; Ain't No Way and Natural Born Killers (all S1).
+
+All of the above are flagged on the cards' pages through `data/corrections.json`.

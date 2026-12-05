@@ -1,0 +1,8 @@
+{
+  "name": "TBC Index",
+  "short_name": "TBC Index",
+  "icons": [{ "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "background_color": "#0d0d10",
+  "theme_color": "#0d0d10",
+  "display": "browser"
+}

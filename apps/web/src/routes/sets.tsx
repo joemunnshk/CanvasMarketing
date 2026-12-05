@@ -1,0 +1,41 @@
+import { createFileRoute, Link } from '@tanstack/react-router'
+import { cards, sets, imageUrl, CATEGORY_LABELS, formatDate } from '../lib/cards'
+
+export const Route = createFileRoute('/sets')({
+  component: SetsPage,
+})
+
+function SetsPage() {
+  return (
+    <div className="sets-page">
+      <section className="hero">
+        <h1>Sets</h1>
+        <p>The two To Be Continued seasons, then the chases, autographs and promos that the checklist leaves out.</p>
+      </section>
+      <ul className="set-list">
+        {sets.map((s) => {
+          const inSet = cards.filter((c) => c.set === s.code)
+          const cover = inSet.find((c) => c.image)
+          return (
+            <li key={s.code}>
+              <Link to="/" search={{ set: s.code }} className="set-row">
+                <div className="set-cover">{cover && <img src={imageUrl(cover)} alt="" loading="lazy" />}</div>
+                <div className="set-info">
+                  <strong>{s.name}</strong>
+                  <span className="set-meta">
+                    {CATEGORY_LABELS[s.category] ?? s.category}
+                    {s.releaseDate && ` · from ${formatDate(s.releaseDate)}`}
+                  </span>
+                </div>
+                <div className="set-count">
+                  <strong>{inSet.length}</strong>
+                  <span>{inSet.length === 1 ? 'entry' : 'entries'}</span>
+                </div>
+              </Link>
+            </li>
+          )
+        })}
+      </ul>
+    </div>
+  )
+}

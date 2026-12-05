@@ -1,10 +1,13 @@
 # Open questions for Joe
 
-1. Repo name and owner (for example `joemunnshk/StephTBC`), and whether it should be public like the Hero Rush Index.
-2. Promo cards: which ones exist, with a link or photo for each (Hanzi Chase, GOAT Chase, Mickey Ardell Chase, others?).
-   Do they have parallels or print runs?
-3. Card images: where should they come from (Canvas product pages, Instagram, your own scans, eBay listings)?
-4. Do autos (case-hit signatures) and the My Brother's Keeper dual auto belong in v1?
-5. Are the Total columns meant to leave out some parallels? See `data-issues.md`.
-6. Is there an official card number per card, or should IDs be generated (for example `s2-01-36-foot-dagger`)?
-7. Is there a Season 3, and where would its checklist appear?
+Settled on 5 Dec 2026: the repo is `joemunnshk/CanvasMarketing`; promos, chases and autos are in (as a framework to fill in);
+pictures come from the checklist's Drive links.
+
+Still open:
+1. **Totals.** Each card's Total Printed in the checklist is 335 less than the sum of its parallels. Joe will confirm later.
+   Until then the site shows the sum and the checklist figure side by side.
+2. **The unnamed Season 2 parallel (/1).** Is it Tru Gold?
+3. **The dates** flagged in `data-issues.md` (Avenger, Super Steph, Not Enough Yet, From the Booth).
+4. **Four pairs of cards share a picture** in the checklist. Which picture belongs to which card?
+5. Which promos exist beyond the chases, and what are the chase and autograph card lists?
+6. Is there a Season 3, and where will its checklist appear?

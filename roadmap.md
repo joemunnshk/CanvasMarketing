@@ -4,13 +4,18 @@
 Ship v1 of the Steph Curry TBC index: every Season 1 and Season 2 card with every parallel and print run, searchable, with
 the known promo and chase cards added by hand and sourced.
 
-## This week
-1. Scaffold the repo from the Hero Rush Index (web + admin apps, same stack and deploy setup).
-2. Import `data/raw/TBC_Season_Checklists.csv` into `cards.json` / `sets.json` with a repeatable import script.
-3. Resolve or flag every item in `context/data-issues.md`, using `data/corrections.json` for fixes.
-4. Add the promo and chase cards (Hanzi Chase, GOAT Chase, Mickey Ardell Chase, others Joe lists) with source links.
-5. Card list, card page and set page with search, filtered by season, parallel and print run.
-6. Deploy to GitHub Pages.
+## Done (5 Dec 2026)
+- Scaffolded from the Hero Rush Index: web and admin apps, same stack and deploy setup.
+- `npm run import` builds all 82 season cards from the checklist; every known data problem is flagged on its card.
+- Placeholder groups and entries for the GOAT, Hanzi and Mickey Ardell chases, Season 2 autographs, My Brother's Keeper and
+  other promos, editable in the admin app.
+- Card list with search and filters (set, type, parallel, missing picture), card pages with the parallels table, sets page.
+- "Fetch card pictures" GitHub Action for the checklist's Drive pictures.
+
+## Next
+1. Run the picture workflow and fix any pictures that fail to download.
+2. Joe confirms the open items in `context/open-questions.md` (totals, the unnamed Season 2 parallel, the dates).
+3. Split each chase and autograph placeholder into individual cards once their lists are known, and add other promos.
 
 ## Out of scope for v1
 - Prices, sales history or market values
@@ -19,6 +24,7 @@ the known promo and chase cards added by hand and sourced.
 - Posters and non-card products
 - Any scraping that needs a login
 
-## Decisions to confirm (see `context/open-questions.md`)
-- Repo name and site URL
-- Where card images come from
+## Decisions
+- Repo: `joemunnshk/CanvasMarketing` (public), hosted on GitHub Pages.
+- Pictures: the checklist's Google Drive links; "Picture coming soon" until a picture exists.
+- Promos, chases and autos are in scope for v1.

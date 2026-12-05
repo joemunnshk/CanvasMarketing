@@ -1,0 +1,36 @@
+{
+  "_about": "Fixes and flags applied on top of data/raw by scripts/import-checklist.mjs. Never edit data/raw. A fix changes a value and must give its reason. A flag changes nothing; it shows a 'check this' note on the card's page. Remove a flag once it is confirmed.",
+  "parallelNames": {
+    "S2": {
+      "Silever Surfer": { "to": "Silver Surfer", "reason": "Typo in the Season 2 header; Season 1 spells it Silver Surfer." }
+    }
+  },
+  "unnamedParallels": {
+    "S2": {
+      "label": "Unnamed /1",
+      "reason": "The Season 2 header has 23 print-run columns but names only 22 parallels. This one is the last column before Total. It may be Tru Gold, as in Season 1. Not confirmed."
+    }
+  },
+  "cardFixes": {
+    "Avenger": { "season": "S1", "date": null, "reason": "The checklist gives 7/16/1905, which is impossible. Date unknown until confirmed." }
+  },
+  "cardFlags": {
+    "S2|Super Steph": "The checklist dates this 10/24/2026, a year after the cards around it. It is probably 10/24/2025.",
+    "S1|Not Enough Yet": "The checklist dates this 1/23/2024, but it sits between January 2025 cards. It is probably 1/23/2025.",
+    "S2|From the Booth": "Dated 2/15/2026 in the checklist but listed after 10 Years Ago (2/27/2026). The date or the order is wrong.",
+    "S2|36 Foot Dagger": "The checklist shows 3 Cold Cut prints. Every other card has 5.",
+    "S2|Fire Horse 2026": "The checklist has no Hallmark value for this card (the cell is blacked out).",
+    "S2|One-Handed Magic": "The checklist links the same picture as Better Fundamentals. One of them may be wrong.",
+    "S2|Better Fundamentals": "The checklist links the same picture as One-Handed Magic. One of them may be wrong.",
+    "S1|Turnaround Half-Court Shot": "The checklist links the same picture as 25000. One of them may be wrong.",
+    "S1|25000": "The checklist links the same picture as Turnaround Half-Court Shot. One of them may be wrong.",
+    "S1|First Man on the 4000 Land": "The checklist links the same picture as Yes Blood, Still No Foul. One of them may be wrong.",
+    "S1|Yes Blood, Still No Foul": "The checklist links the same picture as First Man on the 4000 Land. One of them may be wrong.",
+    "S1|Ain't No Way": "The checklist links the same picture as Natural Born Killers. One of them may be wrong.",
+    "S1|Natural Born Killers": "The checklist links the same picture as Ain't No Way. One of them may be wrong."
+  },
+  "seasonFlags": {
+    "S2": "The checklist heads Slight Ice /11, but every card lists 10. Gold Holo drops to 0 from Human Torch (20 Nov 2025) onwards.",
+    "BOTH": "Each card's Total Printed in the checklist (1,570 for most) is 335 less than the sum of its parallels (1,905). Not yet confirmed which is right; the site shows the sum."
+  }
+}

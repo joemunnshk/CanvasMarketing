@@ -33,7 +33,8 @@ says otherwise:
 - Explain the plan before you edit anything that changes the data model or what users see.
 - Make small changes that can be reviewed: one ticket per change, with no files touched outside that ticket's scope.
 - Keep to the existing code style. Don't add libraries the Hero Rush Index doesn't already use without asking.
-- After each change, run `node scripts/validate-data.mjs` and the build, then open the site in the preview and check it.
+- After each change, run `npm run validate` and `npm run build:web`, then open the site in the preview and check it.
+- Season data changes go through `npm run import` and `data/corrections.json`, never by editing `cards.json` by hand.
 - Finish every task with a summary of **what changed, what you tested and what needs Joe's review.**
 
 ## Quality bar

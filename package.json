@@ -1,0 +1,19 @@
+{
+  "name": "canvas-marketing-tbc-index",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=apps/web",
+    "dev:admin": "npm run dev --workspace=apps/admin",
+    "build:web": "npm run build --workspace=apps/web",
+    "preview:web": "npm run preview --workspace=apps/web",
+    "import": "node scripts/import-checklist.mjs",
+    "images": "node scripts/fetch-images.mjs && node scripts/import-checklist.mjs",
+    "validate": "node scripts/validate-data.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.5"
+  }
+}
