@@ -23,9 +23,9 @@ flag something, use `data/corrections.json`: a fix changes a value and gives a r
 card's page. To update for a new card or season, export the sheet again over the CSV, add the card's Drive picture link to
 `data/raw/image-links.tsv`, and run `npm run import`.
 
-**Promos, chases and autographs.** These are cards with `"source": "manual"`. The import never changes them. Their groups
-(GOAT Chase, Hanzi Chase, Mickey Ardell Chase, Season 2 autographs, My Brother's Keeper, Other promos) live in
-`sets.manual.json`, and each one says it isn't an official product code. Add and edit them in the admin app, and give every
+**Promos, chases and autographs.** These are cards with `"source": "manual"`. The import never changes them. A card goes in the set it's pulled
+from: the GOAT, Hanzi and Mickey Ardell chases and the Season 2 autographs are in Season 2. Cards sold on their own get a
+group in `sets.manual.json` (My Brother's Keeper, Other promos), and each group says it isn't an official product code. Add and edit them in the admin app, and give every
 card a source link. Chases and autos start as one placeholder entry per group; split them into one entry per card once the
 card list is known.
 

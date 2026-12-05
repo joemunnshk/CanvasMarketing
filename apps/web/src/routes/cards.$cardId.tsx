@@ -63,7 +63,8 @@ function CardPage() {
               {set.name}
             </Link>
           )}
-          {set?.note && <p className="set-note">{set.note}</p>}
+          {/* The seasons' notes are about the checklist, so chases and autos pulled from a season don't repeat them. */}
+          {set?.note && !(card.source === 'manual' && set.category === 'base') && <p className="set-note">{set.note}</p>}
 
           {card.flags.length > 0 && (
             <div className="flags">

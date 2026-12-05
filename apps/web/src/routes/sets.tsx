@@ -14,7 +14,7 @@ function SetsPage() {
     <div className="sets-page">
       <section className="hero">
         <h1>Sets</h1>
-        <p>The two To Be Continued seasons, then the chases, autographs and promos that the checklist leaves out.</p>
+        <p>The two To Be Continued seasons, with the chases and autographs pulled from them, then cards sold on their own.</p>
       </section>
       <ul className="set-list">
         {sets.map((s) => {

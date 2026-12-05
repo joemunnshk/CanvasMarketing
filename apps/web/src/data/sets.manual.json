@@ -1,33 +1,5 @@
 [
   {
-    "code": "GOAT",
-    "name": "GOAT Chase",
-    "category": "chase",
-    "releaseDate": "2026-07-01",
-    "note": "Not an official product code. Canvas announced this chase with the Season 2 product drop on 1 July 2026. The card list, parallels and print runs haven't been published."
-  },
-  {
-    "code": "HANZI",
-    "name": "Hanzi Chase",
-    "category": "chase",
-    "releaseDate": "2026-07-01",
-    "note": "Not an official product code. Canvas announced this chase with the Season 2 product drop on 1 July 2026. The card list, parallels and print runs haven't been published."
-  },
-  {
-    "code": "ARDELL",
-    "name": "Mickey Ardell Chase",
-    "category": "chase",
-    "releaseDate": "2026-07-01",
-    "note": "Not an official product code. Canvas announced these chase cards with the Season 2 product drop on 1 July 2026. The card list, parallels and print runs haven't been published."
-  },
-  {
-    "code": "S2AUTO",
-    "name": "Season 2 autographs",
-    "category": "auto",
-    "releaseDate": "2026-07-01",
-    "note": "Not an official product code. Groups the autograph case hits from Season 2 boxes and cases."
-  },
-  {
     "code": "MBK",
     "name": "My Brother's Keeper · Canvas x Birdsong",
     "category": "auto",
