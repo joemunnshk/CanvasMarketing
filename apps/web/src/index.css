@@ -721,3 +721,93 @@ main {
   text-align: center;
   padding: 8px;
 }
+
+/* QC pass, 5 Dec 2026 */
+
+/* A clear focus ring for keyboard users on every control. */
+a:focus-visible,
+button:focus-visible,
+select:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.site-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+}
+
+.pager a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 48%;
+  font: 500 14px var(--body);
+}
+
+.pager a:last-child {
+  text-align: right;
+  justify-content: flex-end;
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+
+.empty a {
+  display: inline-block;
+  margin-top: 8px;
+  color: var(--text);
+}
+
+.parallels td a {
+  display: inline-block;
+  padding: 4px 0;
+}
+
+/* Fingers need 44px targets. */
+@media (pointer: coarse) {
+  .search,
+  .filters select,
+  .clear,
+  .more {
+    height: 44px;
+    font-size: 16px; /* 16px stops iOS zooming into the field */
+  }
+  .site-nav a {
+    min-height: 44px;
+  }
+}
+
+@media (max-width: 760px) {
+  .hero {
+    padding: 24px 0 8px;
+  }
+  .hero h1 {
+    font-size: 32px;
+  }
+  .hero p {
+    font-size: 14px;
+  }
+  .filters {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+  }
+  .filters select {
+    width: 100%;
+    min-width: 0;
+  }
+  .filters .clear {
+    grid-column: 1 / -1;
+  }
+  .detail-art {
+    max-width: 300px;
+    margin: 0 auto;
+    width: 100%;
+  }
+}

@@ -2,6 +2,7 @@ import { createFileRoute, Link, notFound, useNavigate } from '@tanstack/react-ro
 import { useEffect } from 'react'
 import { cards, getSet, imageUrl, totalPrinted, formatDate, formatNumber, CATEGORY_LABELS, type Card } from '../lib/cards'
 import { CardArt } from '../components/CardArt'
+import { lastListSearch, useTitle } from '../lib/page'
 
 export const Route = createFileRoute('/cards/$cardId')({
   loader: ({ params }) => {
@@ -23,6 +24,7 @@ function CardPage() {
   const navigate = useNavigate()
   const set = getSet(card.set)
   const total = totalPrinted(card)
+  useTitle(card.cardNo ? `${card.name} (${card.cardNo})` : card.name)
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
@@ -37,7 +39,7 @@ function CardPage() {
 
   return (
     <article className="detail">
-      <Link to="/" className="back">
+      <Link to="/" search={lastListSearch} className="back">
         ← All cards
       </Link>
 
@@ -65,7 +67,7 @@ function CardPage() {
 
           {card.flags.length > 0 && (
             <div className="flags">
-              <h2>To check</h2>
+              <h2>Needs confirming</h2>
               <ul>
                 {card.flags.map((f) => (
                   <li key={f}>{f}</li>
@@ -140,14 +142,14 @@ function CardPage() {
           <nav className="pager">
             {prev ? (
               <Link to="/cards/$cardId" params={{ cardId: prev.id }}>
-                ← {prev.name}
+                ← {pagerLabel(prev)}
               </Link>
             ) : (
               <span />
             )}
             {next && (
               <Link to="/cards/$cardId" params={{ cardId: next.id }}>
-                {next.name} →
+                {pagerLabel(next)} →
               </Link>
             )}
           </nav>
@@ -155,4 +157,8 @@ function CardPage() {
       </div>
     </article>
   )
+}
+
+function pagerLabel(c: Card): string {
+  return c.cardNo ? `${c.cardNo} · ${c.name}` : c.name
 }

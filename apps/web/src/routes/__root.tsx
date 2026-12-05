@@ -1,15 +1,21 @@
 import { createRootRoute, Link, Outlet } from '@tanstack/react-router'
 import { cards } from '../lib/cards'
+import { useTitle } from '../lib/page'
 
 export const Route = createRootRoute({
   component: RootLayout,
-  notFoundComponent: () => (
+  notFoundComponent: NotFound,
+})
+
+function NotFound() {
+  useTitle('Page not found')
+  return (
     <div className="empty">
       <p>That page doesn't exist.</p>
       <Link to="/">Back to all cards</Link>
     </div>
-  ),
-})
+  )
+}
 
 function RootLayout() {
   return (
